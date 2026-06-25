@@ -2,7 +2,7 @@
 <h1 id="title">大语言模型旧志今译能力测评</h1>
 
 <div align="center">
-    <img src="统计图/Figure_1_dataset_overview.png" alt="评测数据集概览" width="70%">
+    <img src="统计图/Figure_2_evaluation_framework_workflow.png" alt="旧志今译评估框架与研究流程" width="95%">
 </div>
 
 

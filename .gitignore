@@ -1,0 +1,13 @@
+# 忽略本地大模型权重目录
+评估/Auto/bert-base-chinese/
+评估/Auto/roberta-large/
+
+# 忽略论文稿件与运行日志
+*.docx
+日志/
+__pycache__/
+*.pyc
+.env
+
+# 系统文件
+.DS_Store

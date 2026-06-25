@@ -1,0 +1,4 @@
+annotation_round,n_candidates,cohen_kappa_model_vs_human_level,icc_rater_total,spearman_model_score_vs_human_total,exact_match_rate,mean_absolute_error,agreement_note
+1,6021,0.061654,0.356325,0.357096,0.470520,2.337818,由模型评估分与人工裁决等级计算；drawIO旧图锚点为Kappa约0.298、ICC约0.441。
+2,6065,0.066090,0.387343,0.357066,0.470404,2.357791,由模型评估分与人工裁决等级计算；drawIO旧图锚点为Kappa约0.298、ICC约0.441。
+3,5962,0.076239,0.380804,0.357403,0.477524,2.323046,由模型评估分与人工裁决等级计算；drawIO旧图锚点为Kappa约0.298、ICC约0.441。

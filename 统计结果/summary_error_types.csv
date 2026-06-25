@@ -1,0 +1,11 @@
+error_tag,annotation_count,mean_severity,affected_candidates,annotation_share
+semantic_mistranslation,2275,2.441319,2275,0.185578
+entity_error,2239,2.417597,2239,0.182641
+cultural_allusion_error,1641,2.413772,1641,0.133861
+omission,1540,2.453247,1540,0.125622
+official_title_error,1267,2.450671,1267,0.103353
+poetry_style_loss,1148,2.379791,1148,0.093645
+fluency_error,811,2.434032,811,0.066155
+temporal_error,659,2.462822,659,0.053756
+unwarranted_addition,593,2.477234,593,0.048373
+format_truncation_error,86,3.000000,86,0.007015
